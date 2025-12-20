@@ -95,3 +95,20 @@ This lab demonstrates extending Strands Agents using **Model Context Protocol (M
 ### Files
 - `lab4_mcp_stdio_agent.py` – MCP-enabled agent example
 
+## Lab 5 – Advanced Processing of Agent Responses (Streaming + Callback Handlers)
+
+This lab demonstrates how to intercept and process agent events during execution using two approaches.
+
+### What it covers
+- **FastAPI streaming endpoint** using `agent.stream_async(...)`
+- **Callback handler** to intercept:
+  - model output (`data`)
+  - tool usage (`current_tool_use`)
+
+### Key constraint handled
+- Workshop IAM role may restrict Bedrock streaming APIs (`InvokeModelWithResponseStream`),
+  so demos can be configured using non-streaming Bedrock model settings when needed.
+
+### Files
+- `lab5_fastapi_stream.py` – FastAPI endpoint that streams agent output to clients
+- `lab5_callback_handler.py` – Callback handler example that highlights tool usage and model output

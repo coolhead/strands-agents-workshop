@@ -1,10 +1,17 @@
-# MCP protocol + clients
+# Strands Agents SDK
 strands
+
+# MCP protocol + client
 mcp
 
 # AWS SDK
 boto3
 botocore
 
-# uv provides uvx (needed for AWS MCP servers)
+# uv provides uvx (needed for MCP servers)
 uv
+
+# Lab 5 FastAPI streaming demo
+fastapi
+uvicorn
+pydantic
