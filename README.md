@@ -39,6 +39,11 @@ Detailed Kiro interaction summaries are documented in `.kiro/interaction-log.md`
 
 ## Scope
 
-Note: This repository focuses on completing the core Lab 1 objective (first agent execution). 
-Optional sections such as custom tools, logging configuration, and advanced examples are intentionally omitted to keep the submission minimal and aligned with workshop constraints.
+This repository focuses on completing the core Lab 1 objectives:
+- Successful Strands agent execution
+- Bedrock non-streaming workaround
+- Tool usage demonstration (calculator + custom tool)
+
+The implementation is intentionally minimal and aligned with workshop constraints,
+without modifying IAM policies or switching model providers.
 
