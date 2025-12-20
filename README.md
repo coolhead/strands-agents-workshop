@@ -33,9 +33,11 @@ Detailed Kiro interaction summaries are documented in `.kiro/interaction-log.md`
 
 ## Known Constraints
 
-- Workshop AWS roles do not allow Bedrock streaming APIs
-- Model selection is limited to workshop-enabled inference profiles
-- All solutions are implemented without changing IAM policies
+- Workshop IAM roles may restrict Bedrock **streaming APIs** (e.g., `InvokeModelWithResponseStream`)
+- Model access is limited to workshop-enabled inference profiles / regions
+- All solutions avoid modifying IAM policies (workshop-safe)
+
+
 
 ## Scope
 
@@ -58,3 +60,38 @@ without changing agent logic.
 - No AWS credentials or IAM permissions required
 
 This highlights Strands Agents’ clean model provider abstraction.
+
+## Lab 3 – Restaurant Assistant (Tools + AWS Integration)
+
+This lab implements a simple “restaurant assistant” agent using Strands tools and AWS resources.
+
+### What it covers
+- A Strands Agent that calls tool functions for booking-related actions
+- Tool organization under `lab3_restaurant_assistant/tools/`
+- AWS integration patterns used in the workshop (boto3 usage and environment-driven configuration)
+
+### Folder
+- `lab3_restaurant_assistant/` – Agent + tools for booking workflows
+
+
+## Lab 4 – MCP Tools (AWS Docs MCP + CDK MCP via stdio)
+
+This lab demonstrates extending Strands Agents using **Model Context Protocol (MCP)** servers over **stdio**.
+
+### What it covers
+- Connecting to MCP servers via `stdio_client(...)`
+- AWS Documentation MCP server:
+  - `search_documentation`
+  - `read_documentation`
+  - `recommend`
+- CDK MCP server:
+  - `CDKGeneralGuidance` and other CDK helper tools
+- Producing tool-traceable output (shows which tools were called and when)
+
+### Key constraints handled
+- Workshop IAM roles may not allow **Bedrock streaming** (`InvokeModelWithResponseStream`)
+- Some Strands defaults use streaming unless explicitly disabled
+
+### Files
+- `lab4_mcp_stdio_agent.py` – MCP-enabled agent example
+

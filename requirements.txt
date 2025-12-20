@@ -1,0 +1,9 @@
+# MCP protocol + clients
+mcp
+
+# AWS SDK
+boto3
+botocore
+
+# uv provides uvx (needed for AWS MCP servers)
+uv
