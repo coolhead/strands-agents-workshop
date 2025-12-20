@@ -2,7 +2,7 @@
 
 This repository contains hands-on experiments and fixes implemented while completing the AI for Bharat Strands Agents workshop using Kiro-assisted development.
 
-## Session 1 – First Agent & Bedrock IAM Issue
+## Lab 1 – First Agent & Bedrock IAM Issue
 
 **Problem**
 Initial Strands agent execution failed due to AWS Bedrock streaming permissions (`InvokeModelWithResponseStream`) not being allowed for the workshop IAM role.
@@ -47,3 +47,14 @@ This repository focuses on completing the core Lab 1 objectives:
 The implementation is intentionally minimal and aligned with workshop constraints,
 without modifying IAM policies or switching model providers.
 
+## Lab 2 – Ollama Model Provider (Local)
+
+This lab demonstrates switching from Amazon Bedrock to a local Ollama-backed model
+without changing agent logic.
+
+- Ollama server runs locally (`ollama serve`)
+- Model pulled locally (`llama3.1`)
+- Agent configured using `OllamaModel`
+- No AWS credentials or IAM permissions required
+
+This highlights Strands Agents’ clean model provider abstraction.
