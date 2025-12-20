@@ -37,8 +37,6 @@ Detailed Kiro interaction summaries are documented in `.kiro/interaction-log.md`
 - Model access is limited to workshop-enabled inference profiles / regions
 - All solutions avoid modifying IAM policies (workshop-safe)
 
-
-
 ## Scope
 
 This repository focuses on completing the core Lab 1 objectives:
@@ -48,6 +46,11 @@ This repository focuses on completing the core Lab 1 objectives:
 
 The implementation is intentionally minimal and aligned with workshop constraints,
 without modifying IAM policies or switching model providers.
+
+
+### Evidence
+
+![Lab 1 – Simple Strands Agent Execution](docs/lab1_simple_agent_joke.png)
 
 ## Lab 2 – Ollama Model Provider (Local)
 
@@ -61,6 +64,11 @@ without changing agent logic.
 
 This highlights Strands Agents’ clean model provider abstraction.
 
+### Evidence
+
+![Lab 2 – Tools Agent Invocation](docs/lab2_tools_agent.png)
+
+
 ## Lab 3 – Restaurant Assistant (Tools + AWS Integration)
 
 This lab implements a simple “restaurant assistant” agent using Strands tools and AWS resources.
@@ -72,6 +80,11 @@ This lab implements a simple “restaurant assistant” agent using Strands tool
 
 ### Folder
 - `lab3_restaurant_assistant/` – Agent + tools for booking workflows
+
+
+### Evidence
+
+![Lab 3 – Restaurant Assistant Agent](docs/lab3_restaurant_assistant_agent.png)
 
 
 ## Lab 4 – MCP Tools (AWS Docs MCP + CDK MCP via stdio)
@@ -95,6 +108,10 @@ This lab demonstrates extending Strands Agents using **Model Context Protocol (M
 ### Files
 - `lab4_mcp_stdio_agent.py` – MCP-enabled agent example
 
+### Evidence
+
+![Lab 4 – MCP stdio Agent Execution](docs/lab4_mcp_stdio_agent.png)
+
 ## Lab 5 – Advanced Processing of Agent Responses (Streaming + Callback Handlers)
 
 This lab demonstrates how to intercept and process agent events during execution using two approaches.
@@ -112,3 +129,21 @@ This lab demonstrates how to intercept and process agent events during execution
 ### Files
 - `lab5_fastapi_stream.py` – FastAPI endpoint that streams agent output to clients
 - `lab5_callback_handler.py` – Callback handler example that highlights tool usage and model output
+
+### Evidence
+
+![Lab 5 – Streaming Agent with Callbacks](docs/lab5_streaming_callbacks.png)
+
+
+## Lab 6 – Guardrails (Safety Enforcement)
+
+This lab demonstrates enforcing safety and policy constraints using Amazon Bedrock Guardrails.
+
+### What it covers
+- Attaching a Bedrock Guardrail to a Strands Agent
+- Blocking restricted financial advice (fiduciary guidance)
+- Explicit `guardrail_intervened` stop reason returned by the model
+
+### Evidence
+
+![Lab 6 – Guardrail Intervention](docs/lab6_guardrails_intervened.png)
