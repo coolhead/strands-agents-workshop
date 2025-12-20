@@ -132,7 +132,7 @@ This lab demonstrates how to intercept and process agent events during execution
 
 ### Evidence
 
-![Lab 5 – Streaming Agent with Callbacks](docs/lab5_streaming_callbacks.png)
+![Lab 5 – Streaming Agent with Callbacks](docs/lab5_fastapi_callback_handler_agent.png)
 
 
 ## Lab 6 – Guardrails (Safety Enforcement)
